@@ -1,0 +1,13 @@
+{
+  "name": "starter",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "version": "1.0.0",
+  "description": "A clean, object-oriented Point of Sale (POS) system built in JavaScript for Jerry's Quick Mart grand opening.",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

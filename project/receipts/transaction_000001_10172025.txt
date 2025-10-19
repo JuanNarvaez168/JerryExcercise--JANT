@@ -1,0 +1,15 @@
+October 17, 2025
+TRANSACTION: 000001
+
+ITEM        QUANTITY    UNIT PRICE    TOTAL
+Milk        2           $3.50         $7.00
+
+************************************
+TOTAL NUMBER OF ITEMS SOLD: 2
+SUB-TOTAL: $7.00
+TAX (6.5%): $0.00
+TOTAL: $7.00
+CASH: $7.00
+CHANGE: $0.00
+*************************************
+YOU SAVED: $0.50!
